@@ -121,3 +121,4 @@ shutdown: 1
 gettimeofday: 1
 kill: 1
 fchown: 1
+execveat: 1
